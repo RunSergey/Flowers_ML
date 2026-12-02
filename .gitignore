@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+data/processed/*
+
+# Model weights
+weights/*
+*.pth
+*.pt
+*.ckpt
+
+# Results
+results/plots/*
+
+# System
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+kaggle.json
