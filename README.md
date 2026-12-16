@@ -4,11 +4,11 @@
 
 ## С чего начать проверку
 
-1. [Итоговый блокнот](notebooks/final_team_ensemble.ipynb) — простое объяснение, графики, проверка весов и создание `submission.csv`. Его можно открыть в Colab через GitHub.
+1. [Итоговый блокнот](notebooks/final_team_ensemble.ipynb) ([открыть в Colab](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/final-2026-12-16/notebooks/final_team_ensemble.ipynb)) — простое объяснение, графики, проверка весов и создание `submission.csv`.
 2. [Подробный отчёт](docs/FINAL_REPORT.md) — вся доступная история команды, роли, результаты и ограничения оценки.
 3. [Лучший сабмит](results/final/submission_best.csv) — 676 строк в порядке `sample_submission.csv`. **Это локальный кандидат; Kaggle score пока неизвестен.**
 4. [Все сравниваемые сабмиты](results/final/) — отдельно исходная пара, пара с Антоном, пара с Викой и ансамбль всей команды; [точные метрики и хеши](results/final/ensemble_report.json).
-5. **Веса лучшего решения:** `resnet50_240_pu_fold0.pt` и `resnet18_pu_fold0.pt`. Оба файла сохранены локально в `weights/final/`; ссылка на GitHub Release будет добавлена после публикации. Их SHA‑256 указаны ниже и проверяются в итоговом блокноте.
+5. **Веса лучшего решения:** [ResNet‑50](https://github.com/RunSergey/Flowers_ML/releases/download/final-2026-12-16/resnet50_240_pu_fold0.pt) и [ResNet‑18](https://github.com/RunSergey/Flowers_ML/releases/download/final-2026-12-16/resnet18_pu_fold0.pt) в [GitHub Release](https://github.com/RunSergey/Flowers_ML/releases/tag/final-2026-12-16). Их SHA‑256 указаны ниже и проверяются в итоговом блокноте.
 
 | Модель | Fold 0 Balanced Accuracy | Роль |
 |---|---:|---|
@@ -25,7 +25,7 @@
 
 | Участник | Работа | Статус |
 |---|---|---|
-| Сергей | [ResNet‑50: полные букеты → кропы](notebooks/sergey/resnet50_240_pu_colab.ipynb), [ResNet‑18 PU](notebooks/sergey/bouquet_pu_pretraining.ipynb) | допустимые, входят в итог |
+| Сергей | [ResNet‑50: полные букеты → кропы](notebooks/sergey/resnet50_240_pu_colab.ipynb) ([Colab](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/final-2026-12-16/notebooks/sergey/resnet50_240_pu_colab.ipynb)), [ResNet‑18 PU](notebooks/sergey/bouquet_pu_pretraining.ipynb) ([Colab](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/final-2026-12-16/notebooks/sergey/bouquet_pu_pretraining.ipynb)) | допустимые, входят в итог |
 | Антон | [исходный Colab](notebooks/anton/original_scratch_resnet50.ipynb), [локальный runner](src/resnet50_scratch.py) | `weights=None`, проверен на том же fold |
 | Вика | [архивный классификатор](notebooks/vika/original_pretrained_resnet18_UNSAFE.ipynb), [архивный детектор](notebooks/vika/original_detector_incomplete.ipynb), [исправленный runner](src/team_vika_scratch.py) | архивный классификатор использует запрещённые веса; в сравнение включён только наш новый запуск с `weights=None` |
 

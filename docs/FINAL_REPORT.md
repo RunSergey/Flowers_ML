@@ -6,7 +6,7 @@
 
 Лучший проверенный рецепт: поровну усреднить вероятности собственной **ResNet‑50 240 px** и собственной **ResNet‑18 160 px**. Обе сети стартовали с `weights=None`, прошли внутреннее обучение на полных букетах из официального набора, а затем обучались на размеченных кропах **только fold 1+2**. На 1144 кропах fold 0 средняя полнота 30 классов (Balanced Accuracy) — **0,66991**, обычная Accuracy — **0,67570**. Готовый файл — [`submission_best.csv`](../results/final/submission_best.csv), 676 строк. Kaggle score этого файла пока не получен.
 
-Веса: `weights/final/resnet50_240_pu_fold0.pt` и `weights/final/resnet18_pu_fold0.pt`. Их контрольные SHA‑256 находятся в [README](../README.md) и [`ensemble_report.json`](../results/final/ensemble_report.json). Эти файлы сохранены локально; облачная ссылка будет добавлена после публикации.
+Веса: [ResNet‑50](https://github.com/RunSergey/Flowers_ML/releases/download/final-2026-12-16/resnet50_240_pu_fold0.pt) и [ResNet‑18](https://github.com/RunSergey/Flowers_ML/releases/download/final-2026-12-16/resnet18_pu_fold0.pt). Они опубликованы в [GitHub Release](https://github.com/RunSergey/Flowers_ML/releases/tag/final-2026-12-16). Контрольные SHA‑256 находятся в [README](../README.md) и [`ensemble_report.json`](../results/final/ensemble_report.json).
 
 ## Данные и правило честности
 
