@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "reviewed": 1000,
+  "labels": {
+    "background": 424,
+    "plant": 480,
+    "uncertain": 96
+  },
+  "lagurus_labels": {
+    "uncertain": 23,
+    "background": 200,
+    "plant": 25
+  },
+  "binary_samples": 3191,
+  "binary_by_fold_and_label": {
+    "fold1_background": 200,
+    "fold1_plant": 1388,
+    "fold2_background": 224,
+    "fold2_plant": 1379
+  },
+  "fold0_overlap": 0,
+  "sha256": {
+    "queue.csv": "80c89313f0a93c4d1bedb4672d5fd35f0482792e2721f5b10d8f142c44f14fc1",
+    "reviewed.csv": "09795681b79295de6f60d285aa3901fd0b73871c06e4b436c1c5a1336c36fc5c",
+    "positive_manifest.csv": "622cabae709c3797c253c0a6d9734d37078aec0bc8d5686e7e3cfa1b31011fd0",
+    "binary_manifest.csv": "bb32bae0986af80e413f67115d8cc3d69315f52ac64999741a24144bc64da81b"
+  }
+}

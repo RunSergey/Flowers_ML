@@ -19,6 +19,7 @@ weights/final/
 *.pth
 *.pt
 *.ckpt
+!active_learning/weights/exp01_resnet18_scratch.pt
 !weights/sergey/*.pt
 !weights/anton/*.pth
 !weights/vika/*.pth
@@ -33,3 +34,9 @@ Thumbs.db
 # Secrets
 .env
 kaggle.json
+
+# Flowers Lab: рабочая база, модели и сборка интерфейса остаются локальными
+active_learning/state/
+active_learning/frontend/node_modules/
+active_learning/frontend/dist/
+active_learning/frontend/tsconfig.tsbuildinfo

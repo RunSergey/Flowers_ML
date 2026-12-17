@@ -11,6 +11,17 @@
 
 Для запуска в Colab нужен свой секрет `KAGGLE_API_TOKEN` и принятые правила конкурса. Блокнот сам клонирует эту ветку, скачивает данные Kaggle, проверяет контрольные суммы весов и сохраняет CSV. Локально достаточно положить официальный набор в `data/raw/` и выполнить блокнот из папки проекта. Секреты и исходные изображения в GitHub не загружаются.
 
+Сообщённый командой [результат Kaggle 0,61423](https://www.kaggle.com/competitions/bouquet-flowers-yndxlcm/submissions#) относится к уже отправленной версии. Для двух новых CSV в этой ветке Kaggle score пока не зафиксирован; не приписывайте им этот результат.
+
+## Открыть решения в Colab
+
+- [Итоговый ансамбль и готовые CSV](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/final_team_submission.ipynb) — воспроизводимый инференс из сохранённых весов.
+- Сергей: [новая ResNet-18](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/sergey/resnet18_manual_gray_pu_fold0.ipynb), [новая ResNet-50](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/sergey/resnet50_manual_gray_pu_fold0.ipynb), [ранняя ResNet-18 PU](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/sergey/bouquet_pu_pretraining.ipynb), [ранняя ResNet-50 PU](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/sergey/resnet50_240_pu_colab.ipynb).
+- Антон: [последняя ResNet-18 с MixUp/CutMix](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/anton/notebook.ipynb), [ранняя ResNet-50](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/anton/original_scratch_resnet50.ipynb).
+- Вика: [итоговая ResNet-18 с MixUp](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/vika/thebestmodel.ipynb), [сравнение RGB и grayscale](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/vika/ver2_0.ipynb), [EfficientNet-B0 с нуля](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/vika/last_model.ipynb). Остальные исходные опыты описаны в [папке Вики](notebooks/vika/README.md).
+
+Все ссылки открывают блокноты прямо в Colab. Исходные опыты участников сохранены как исторические материалы: некоторые содержат локальные пути автора. Для проверки итогового submission запускайте первый блокнот.
+
 ## Итоговые модели
 
 | Участник | Модель | Обучение и проверка | Сохранённый результат |
@@ -34,6 +45,7 @@
 - [Проверка веса Антона](results/anton/latest_resnet18_validation.json)
 - [Состав и контрольная сумма командного submission](results/final/submission_team_latest.json)
 - [Ручная разметка](data/manual/human_annotations_v32.jsonl) и [её описание](data/manual/README.md)
+- [Flowers Lab](active_learning/README.md) — исходный код программы ручной разметки, проверенные входные предложения и scratch-вес для внутренних обновлений. Рабочая SQLite-база и кэши не нужны для проверки итогового датасета.
 - [Предыдущий отчёт от 16 декабря](docs/REPORT_2026-12-16.md), [его итоговый блокнот](notebooks/archive_team_ensemble_2026-12-16.ipynb) и [архивные кандидаты submission](results/final/)
 
 В `weights/vika/` сохранены семь чекпоинтов экспериментов со случайной инициализацией; в итоговом блокноте используется лучший доступный MixUp-чекпоинт. Два файла из ветки Вики не включены: `best_flower_resnet18.pth` связан с `ResNet18_Weights.DEFAULT`, а `best_bouquet_model.pth` имеет неоднозначное происхождение из двух блокнотов, один из которых использует `weights="DEFAULT"`.
