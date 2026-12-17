@@ -1,0 +1,91 @@
+{
+  "held_out_fold": 0,
+  "rows": 1144,
+  "test_rows": 676,
+  "selection": "Keep the validated ResNet-50 + ResNet-18 pair unless a fixed teammate recipe improves fold-0 BA by at least 0.01; then choose the best qualifying recipe",
+  "best_recipe": "sergey",
+  "scores": {
+    "sergey": {
+      "balanced_accuracy": 0.669908902300104,
+      "accuracy": 0.6756993006993007,
+      "members": [
+        "resnet50",
+        "resnet18"
+      ],
+      "delta_vs_sergey": 0.0,
+      "delta_group_bootstrap_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "sergey_anton": {
+      "balanced_accuracy": 0.6704277942112746,
+      "accuracy": 0.666958041958042,
+      "members": [
+        "resnet50",
+        "resnet18",
+        "anton"
+      ],
+      "delta_vs_sergey": 0.0005188919111706047,
+      "delta_group_bootstrap_ci95": [
+        -0.011115076946156457,
+        0.012948917590402186
+      ]
+    },
+    "sergey_vika": {
+      "balanced_accuracy": 0.6548798891788769,
+      "accuracy": 0.6617132867132867,
+      "members": [
+        "resnet50",
+        "resnet18",
+        "vika"
+      ],
+      "delta_vs_sergey": -0.015029013121227175,
+      "delta_group_bootstrap_ci95": [
+        -0.0296703145007859,
+        8.244443431370686e-05
+      ]
+    },
+    "all_team": {
+      "balanced_accuracy": 0.6501071159398818,
+      "accuracy": 0.6503496503496503,
+      "members": [
+        "resnet50",
+        "resnet18",
+        "anton",
+        "vika"
+      ],
+      "delta_vs_sergey": -0.01980178636022223,
+      "delta_group_bootstrap_ci95": [
+        -0.03887862294377874,
+        -0.0010388804594268625
+      ]
+    }
+  },
+  "submissions": {
+    "sergey": {
+      "path": "results/final/submission_sergey.csv",
+      "sha256": "89209717f4772e5ffd0c036269a25db3e0c1ac4c7d95d9f19a11b65001cb6c15"
+    },
+    "sergey_anton": {
+      "path": "results/final/submission_sergey_anton.csv",
+      "sha256": "04ac7f0560430a4ada7857799a8938ad5ab856ea0d88a9c9743cd9c0ec2f18a0"
+    },
+    "sergey_vika": {
+      "path": "results/final/submission_sergey_vika.csv",
+      "sha256": "82c4a91480f1494a388d10cee2b9bfa116c05cca708e58b485b0616c3ab0b4e7"
+    },
+    "all_team": {
+      "path": "results/final/submission_all_team.csv",
+      "sha256": "35ba512a143f0748f11fb95a43a56826e4859b98e00074874608920845d8217a"
+    }
+  },
+  "best_submission_sha256": "89209717f4772e5ffd0c036269a25db3e0c1ac4c7d95d9f19a11b65001cb6c15",
+  "checkpoint_sha256": {
+    "resnet50_240_pu_fold0.pt": "76795cdaa442af9e1b283d2c66c07ff20bcb00f9a8789aa73b9a6ccb0e4f090e",
+    "resnet18_pu_fold0.pt": "b44783dbe23f12a1ea0ec40cdea2bba3859d4375fb1fb56960c31f05a6918036",
+    "anton_resnet50_fold0.pt": "60e86b52c88d54a42a7ff22d21b9c57c2c0350f4df8f50fb35b45bcc0fb5a467",
+    "vika_resnet18_fold0.pt": "e925c511c6092ec0b17075d0db0028a5a402604543741a33251868bb2b254ad6"
+  },
+  "warning": "Fold 0 has been used for model selection; public/private Kaggle quality is unknown."
+}

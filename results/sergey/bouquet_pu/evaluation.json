@@ -1,0 +1,10 @@
+{
+  "epoch": 120,
+  "balanced_accuracy": 0.6380107771590211,
+  "accuracy": 0.6468531468531469,
+  "group_bootstrap_95_ci": [
+    0.60736005844015,
+    0.6719028327641512
+  ],
+  "readout": "balanced_flip"
+}
