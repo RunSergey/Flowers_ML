@@ -1,0 +1,8 @@
+{
+  "checkpoint": "weights/anton/resnet18_224_mixup_cutmix_best.pth",
+  "fold": 0,
+  "rows": 1144,
+  "balanced_accuracy": 0.6126924702619919,
+  "accuracy": 0.625,
+  "source": "latest notebook and Google Drive weight link"
+}

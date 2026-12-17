@@ -1,0 +1,9 @@
+{
+  "checkpoint": "results/team/anton_scratch_fold0/best.pt",
+  "epoch": 59,
+  "readout": "flip TTA, class-frequency correction",
+  "train_folds": [
+    1,
+    2
+  ]
+}

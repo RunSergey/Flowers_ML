@@ -1,0 +1,25 @@
+{
+  "sergey_resnet18": {
+    "balanced_accuracy": 0.6773194633776128,
+    "accuracy": 0.6861888111888111
+  },
+  "sergey_resnet50": {
+    "balanced_accuracy": 0.6940043130354331,
+    "accuracy": 0.6975524475524476
+  },
+  "anton_resnet18": {
+    "balanced_accuracy": 0.6126924702619919,
+    "accuracy": 0.625
+  },
+  "sergey_pair": {
+    "balanced_accuracy": 0.7134790706265942,
+    "accuracy": 0.7194055944055944
+  },
+  "sergey_plus_anton": {
+    "balanced_accuracy": 0.7041732862074459,
+    "accuracy": 0.7141608391608392
+  },
+  "fold": 0,
+  "rows": 1144,
+  "note": "Vika trained on fold 0, so is excluded from this validation."
+}

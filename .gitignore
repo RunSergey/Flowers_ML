@@ -15,10 +15,13 @@ data/raw/*
 data/processed/*
 
 # Model weights
-weights/*
+weights/final/
 *.pth
 *.pt
 *.ckpt
+!weights/sergey/*.pt
+!weights/anton/*.pth
+!weights/vika/*.pth
 
 # Results
 results/plots/*
