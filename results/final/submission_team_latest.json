@@ -5,7 +5,8 @@
     "anton_resnet18",
     "vika_resnet18_mixup"
   ],
-  "weights": "equal probability average",
+  "main_recipe": "equal average of Sergey ResNet-18 and ResNet-50",
+  "team_recipe": "equal average of all four models",
   "submission_sha256": "97098903e3c7d67a9ec5a397fcc40d02e15a933ae039ba45439478cf26563a3c",
   "team_sha256": "1d6fd51bb0b2bc65fbb327771fecdded82e06617fc7b88b9c50fe21624aac021",
   "rows": 676,
