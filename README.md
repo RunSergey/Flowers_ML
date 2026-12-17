@@ -2,6 +2,8 @@
 
 Классифицируем 30 видов цветов по вырезкам из фотографий букетов. В итоговом блокноте собраны четыре модели: две Сергея, одна Антона и одна Вики. Основной проверенный submission использует пару моделей Сергея; отдельный командный кандидат использует все четыре. Все модели созданы со случайных весов. Датасет берётся только из [соревнования Kaggle](https://www.kaggle.com/competitions/bouquet-flowers-yndxlcm); ручная разметка сделана по фотографиям этого же набора.
 
+**[Итоговый Google Документ для проверки](https://docs.google.com/document/d/1rnQK6ui1PmXCWzk9Hk1cOpE614xjiM3SuOk4KJUliPQ/edit?usp=drivesdk)** — краткая история работы, роли участников, финальный рецепт, графики и все основные ссылки.
+
 ## С чего начать
 
 1. [Итоговый блокнот](notebooks/final_team_submission.ipynb) — загружает готовые веса и создаёт `submission.csv`. [Открыть в Colab](https://colab.research.google.com/github/RunSergey/Flowers_ML/blob/feature/sergey-model/notebooks/final_team_submission.ipynb).
