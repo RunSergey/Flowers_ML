@@ -2,7 +2,8 @@
 
 - [Открыть ноутбук в Colab](https://colab.research.google.com/drive/1nGPZIqkONtYdv5_0eCLWpR_f7u9zE6qh)
 - [Ручная разметка, только чтение](https://drive.google.com/file/d/1r66sRoEMZDlZxYHvYKlhC3bhDCnm7vCh/view)
-- [Папка проекта на Google Диске](https://drive.google.com/drive/folders/1tJYxpTvB-DnFQLmwKnMVhiiD_V-RH0Zy)
+
+Папка `MyDrive/Flowers_ML` у каждого запускающего своя. Для чтения ноутбука и разметки достаточно ссылок выше.
 
 1. Откройте ноутбук и выберите среду выполнения с GPU.
 2. Присоединитесь к соревнованию `bouquet-flowers-yndxlcm` на Kaggle.
